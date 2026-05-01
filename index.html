@@ -1,0 +1,1414 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Principal -->
+  <title>Academia Performar | A Melhor Academia de Futebol em Candeias</title>
+  <meta name="title" content="Academia Performar | A Melhor Academia de Futebol em Candeias">
+  <meta name="description"
+    content="A Academia Performar (Performance) é a principal escola de futebol em Candeias e Recife. Transforme o sonho do seu filho de se tornar um jogador profissional em realidade. Mais de 200 atletas formados e filiada ao Íbis SC.">
+  <meta name="keywords"
+    content="academia de futebol, escola de futebol, academia performance, academia performar, futebol de base, seletiva de futebol, peneira de futebol, ser jogador de futebol profissional, escola de futebol em candeias, escola de futebol em recife, jaboatão dos guararapes, futebol para crianças, treinos de futebol para jovens, íbis sc base">
+  <meta name="author" content="Academia Performar">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="Portuguese">
+
+  <!-- Open Graph / Redes Sociais -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Academia Performar | A Melhor Academia de Futebol em Candeias e Recife">
+  <meta property="og:description"
+    content="Transforme o sonho do seu filho de ser jogador profissional em realidade. A melhor escola de futebol base de Candeias e Recife.">
+  <meta property="og:image" content="performar-hero1.png">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Academia Performar | A Melhor Academia de Futebol em Candeias e Recife">
+  <meta property="twitter:description"
+    content="Transforme o sonho do seu filho de ser jogador profissional em realidade. A melhor escola de futebol base de Candeias e Recife.">
+  <meta property="twitter:image" content="performar-hero1.png">
+  <!-- Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,600;0,700;1,400&family=Barlow+Condensed:wght@700;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'red-brand': '#C0001A',
+            'red-dark': '#8B0013',
+            'red-glow': '#FF1A35',
+            'silver': '#C8C8C8',
+            'silver-light': '#EDEDED',
+            'black-base': '#0A0A0A',
+            'black-medium': '#111111',
+            'black-soft': '#1A1A1A',
+          },
+          fontFamily: {
+            'bebas': ['"Bebas Neue"', 'sans-serif'],
+            'barlow': ['Barlow', 'sans-serif'],
+            'barlow-cond': ['"Barlow Condensed"', 'sans-serif'],
+          },
+          animation: {
+            'pulse-glow': 'pulse-glow 3s ease-in-out infinite',
+            'fade-up': 'fade-up 0.9s ease both',
+            'slide': 'slide 20s linear infinite',
+          },
+          keyframes: {
+            'pulse-glow': {
+              '0%, 100%': { filter: 'drop-shadow(0 0 20px rgba(192,0,26,0.4))' },
+              '50%': { filter: 'drop-shadow(0 0 50px rgba(255,26,53,0.75))' },
+            },
+            'fade-up': {
+              'from': { opacity: '0', transform: 'translateY(35px)' },
+              'to': { opacity: '1', transform: 'translateY(0)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style type="text/tailwindcss">
+    @layer utilities {
+            .btn-primary {
+                @apply inline-block bg-red-brand text-white px-9 py-3.5 font-barlow-cond text-base tracking-[2px] uppercase font-bold border-none cursor-pointer no-underline transition-all duration-200 hover:bg-red-glow hover:-translate-y-0.5 active:translate-y-0;
+                clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 100%, 12px 100%);
+            }
+            .btn-outline {
+                @apply inline-block bg-transparent text-silver-light px-9 py-3.5 font-barlow-cond text-base tracking-[2px] uppercase font-bold border border-white/20 cursor-pointer no-underline transition-all duration-200 hover:border-white hover:text-white;
+            }
+            .glass-nav {
+                @apply bg-black-base/90 backdrop-blur-md border-b border-red-brand/30;
+            }
+        }
+        
+        .carousel-item {
+            @apply absolute inset-0 opacity-0 transition-opacity duration-1000 ease-in-out;
+        }
+        .carousel-item.active {
+            @apply opacity-100;
+        }
+    </style>
+</head>
+
+<body class="bg-black-base text-silver font-barlow overflow-x-hidden leading-relaxed">
+
+  <!-- NAV -->
+  <nav
+    class="fixed top-0 left-0 right-0 z-[100] px-4 md:px-12 py-5 md:py-6 glass-nav flex items-center justify-between">
+    <!-- Redes Sociais (Esquerda) -->
+    <div class="flex items-center gap-4 text-silver hover:text-white transition-colors">
+      <a href="https://www.instagram.com/academia_performaribis?igsh=bDM5YzVkZTNkenB2" target="_blank"
+        class="hover:text-red-glow transition-all duration-300">
+        <i class="fab fa-instagram text-xl"></i>
+      </a>
+      <a href="https://wa.me/5581999981351?text=Ol%C3%A1,%20tenho%20interesse%20na%20Academia%20Performar!%20Gostaria%20de%20saber%20mais."
+        target="_blank" class="hover:text-green-500 transition-all duration-300">
+        <i class="fab fa-whatsapp text-xl"></i>
+      </a>
+    </div>
+
+    <!-- Logo (Centro) -->
+    <div class="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-[45%] md:-translate-y-[40%]">
+      <a href="#inicio" class="flex items-center">
+        <img src="logo-perfomar.png" alt="Logo Performar"
+          class="h-16 md:h-24 w-auto object-contain drop-shadow-[0_0_15px_rgba(192,0,26,0.4)]">
+      </a>
+    </div>
+
+    <!-- Links (Direita) -->
+    <ul class="hidden lg:flex items-center gap-8 text-[10px] lg:text-xs font-bold tracking-[2px] uppercase">
+      <li><a href="#sobre" class="hover:text-red-glow transition-colors">Sobre</a></li>
+      <li><a href="#metodologia" class="hover:text-red-glow transition-colors">Metodologia</a></li>
+      <li><a href="#ibis" class="hover:text-red-glow transition-colors">Filiação</a></li>
+      <li><a href="#local" class="hover:text-red-glow transition-colors">Localização</a></li>
+      <li><a href="#cta"
+          class="bg-red-brand/10 border border-red-brand/40 px-4 py-2 hover:bg-red-brand hover:text-white transition-all duration-300">Inscrições</a>
+      </li>
+    </ul>
+
+    <!-- Mobile Menu Button (Hamburger) -->
+    <button class="lg:hidden text-white text-2xl focus:outline-none">
+      <i class="fas fa-bars"></i>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-28 pb-16 text-center"
+    id="inicio">
+    <!-- Carousel Background -->
+    <div class="absolute inset-0 z-0">
+      <div class="carousel-item active bg-cover bg-center h-full w-full"
+        style="background-image: url('performar-hero1.png');">
+      </div>
+      <div class="carousel-item bg-cover bg-center h-full w-full" style="background-image: url('performar-hero2.png');">
+      </div>
+
+      <!-- Blur layer sits on top of images but below content -->
+      <div class="absolute inset-0 z-10" style="backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px);"></div>
+
+      <!-- Dark gradient overlays for legibility -->
+      <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/90 z-20"></div>
+      <!-- Subtle center vignette to pull focus to text -->
+      <div class="absolute inset-0 z-20 pointer-events-none"
+        style="background: radial-gradient(ellipse 80% 70% at 50% 50%, transparent 30%, rgba(0,0,0,0.55) 100%);"></div>
+    </div>
+
+    <div class="relative z-30 max-w-4xl px-6 animate-fade-up">
+      <div
+        class="inline-flex items-center gap-3 border border-red-brand/60 px-5 py-1.5 text-[10px] md:text-xs tracking-[3px] uppercase text-red-glow font-bold mb-8">
+        <img src="ÍbisSC.png" alt="Íbis SC Logo" class="h-6 w-auto"> Filiado ao Ibis Futebol Clube
+      </div>
+
+      <h1 class="font-bebas text-6xl md:text-8xl lg:text-9xl leading-none tracking-wider text-silver-light mb-2">
+        ACADEMIA <br>
+        <span class="text-red-glow light-sweep block md:inline">PERFORMAR</span>
+      </h1>
+
+      <div class="font-barlow-cond text-sm md:text-xl text-silver tracking-[4px] uppercase mb-4">
+        Academia de Futebol — Candeias, PE
+      </div>
+
+      <p class="italic text-white/70 text-xl mb-8 font-light">"Formando atletas, construindo futuros."</p>
+
+      <div
+        class="inline-flex items-center gap-3 bg-red-brand/10 border border-red-brand/30 px-5 py-2 text-sm text-silver font-semibold mb-10">
+        <img src="ÍbisSC.png" alt="Íbis SC Logo" class="h-6 w-auto"> Filiados ao Ibis Futebol Clube
+      </div>
+
+      <div class="flex flex-wrap gap-4 justify-center">
+        <a href="https://wa.me/5581999981351?text=Ol%C3%A1,%20tenho%20interesse%20na%20Academia%20Performar!%20Gostaria%20de%20saber%20mais."
+          class="btn-primary">Aula Experimental</a>
+        <a href="#sobre" class="btn-outline">Conheça a academia</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NÚMEROS -->
+  <section class="bg-black-medium py-20 relative overflow-hidden" id="numeros">
+    <div class="absolute inset-0 bg-grid-pattern opacity-30"></div>
+    <div class="glow-red -top-1/4 -right-1/4 opacity-40"></div>
+    <div class="glow-red -bottom-1/4 -left-1/4 opacity-40"></div>
+
+    <div class="max-w-6xl mx-auto px-6 text-center relative z-10 fade-in-section">
+      <p class="text-[10px] tracking-[4px] uppercase text-red-glow font-bold mb-3">Nossos números</p>
+      <h2 class="font-bebas text-4xl md:text-6xl text-silver-light tracking-wide mb-12">Resultados que falam</h2>
+
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+        <div
+          class="relative bg-black-soft p-8 border border-red-brand/10 border-t-4 border-t-red-brand overflow-hidden group transition-all duration-300 hover:border-red-brand/30">
+          <span class="font-bebas text-6xl text-red-glow light-sweep block leading-none mb-1">+200</span>
+          <span class="text-xs tracking-widest uppercase text-silver/60 font-bold">Atletas Formados</span>
+          <div
+            class="absolute bottom-0 left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-red-brand/50 to-transparent">
+          </div>
+        </div>
+        <div
+          class="relative bg-black-soft p-8 border border-red-brand/10 border-t-4 border-t-red-brand overflow-hidden group transition-all duration-300 hover:border-red-brand/30">
+          <span class="font-bebas text-6xl text-red-glow light-sweep block leading-none mb-1">+100</span>
+          <span class="text-xs tracking-widest uppercase text-silver/60 font-bold">Profissional / Base</span>
+          <div
+            class="absolute bottom-0 left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-red-brand/50 to-transparent">
+          </div>
+        </div>
+        <div
+          class="relative bg-black-soft p-8 border border-red-brand/10 border-t-4 border-t-red-brand overflow-hidden group transition-all duration-300 hover:border-red-brand/30">
+          <span class="font-bebas text-6xl text-red-glow light-sweep block leading-none mb-1">+25</span>
+          <span class="text-xs tracking-widest uppercase text-silver/60 font-bold">Anos de história</span>
+          <div
+            class="absolute bottom-0 left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-red-brand/50 to-transparent">
+          </div>
+        </div>
+        <div
+          class="relative bg-black-soft p-8 border border-red-brand/10 border-t-4 border-t-red-brand overflow-hidden group transition-all duration-300 hover:border-red-brand/30">
+          <div class="flex flex-col items-center justify-center">
+            <div
+              class="w-16 h-16 bg-white/10 border border-white/20 rounded-full flex items-center justify-center mb-3 group-hover:border-white transition-all duration-300">
+              <img src="ÍbisSC.png" alt="Íbis SC Logo"
+                class="h-10 w-auto opacity-80 group-hover:opacity-100 transition-opacity">
+            </div>
+            <span class="text-xs tracking-widest uppercase text-silver/60 font-bold">Parceiro Oficial FC</span>
+          </div>
+          <div
+            class="absolute bottom-0 left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-red-brand/50 to-transparent">
+          </div>
+        </div>
+      </div>
+
+      <!-- Mini cards dos atletas -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div
+          class="bg-black-soft border border-red-brand/15 p-5 flex items-center gap-4 text-left hover:border-red-brand/40 transition-all duration-300">
+          <div
+            class="w-10 h-10 rounded-full bg-red-brand/20 flex items-center justify-center flex-shrink-0 overflow-hidden">
+            <img src="BAGGIO_1_flamengo_desportiva_111015.jpg" class="w-full h-full object-cover object-top"
+              alt="Douglas Baggio">
+          </div>
+          <div>
+            <p class="font-bebas text-lg text-silver-light leading-none">Douglas Baggio</p>
+            <p class="text-[10px] text-red-glow uppercase tracking-widest font-bold">Ex-Flamengo</p>
+          </div>
+        </div>
+        <div
+          class="bg-black-soft border border-red-brand/15 p-5 flex items-center gap-4 text-left hover:border-red-brand/40 transition-all duration-300">
+          <div
+            class="w-10 h-10 rounded-full bg-red-brand/20 flex items-center justify-center flex-shrink-0 overflow-hidden">
+            <img src="Romulo ex bahia.jpg" class="w-full h-full object-cover object-top" alt="Rômulo">
+          </div>
+          <div>
+            <p class="font-bebas text-lg text-silver-light leading-none">Rômulo</p>
+            <p class="text-[10px] text-red-glow uppercase tracking-widest font-bold">Ex-Bahia</p>
+          </div>
+        </div>
+        <div
+          class="bg-black-soft border border-red-brand/15 p-5 flex items-center gap-4 text-left hover:border-red-brand/40 transition-all duration-300">
+          <div
+            class="w-10 h-10 rounded-full bg-red-brand/20 flex items-center justify-center flex-shrink-0 overflow-hidden">
+            <img src="Otavio-Porto.jpeg" class="w-full h-full object-cover object-top" alt="Otávio">
+          </div>
+          <div>
+            <p class="font-bebas text-lg text-silver-light leading-none">Otávio</p>
+            <p class="text-[10px] text-red-glow uppercase tracking-widest font-bold">Porto FC</p>
+          </div>
+        </div>
+        <div
+          class="bg-black-soft border border-red-brand/15 p-5 flex items-center gap-4 text-left hover:border-red-brand/40 transition-all duration-300">
+          <div
+            class="w-10 h-10 rounded-full bg-red-brand/20 flex items-center justify-center flex-shrink-0 overflow-hidden">
+            <img src="raniel.webp" class="w-full h-full object-cover object-top" alt="Raniel">
+          </div>
+          <div>
+            <p class="font-bebas text-lg text-silver-light leading-none">Raniel</p>
+            <p class="text-[10px] text-red-glow uppercase tracking-widest font-bold">Ex-Santa Cruz</p>
+          </div>
+        </div>
+
+        <!-- Novos mini cards adicionados -->
+        <div
+          class="bg-black-soft border border-red-brand/15 p-5 flex items-center gap-4 text-left hover:border-red-brand/40 transition-all duration-300">
+          <div
+            class="w-10 h-10 rounded-full bg-red-brand/20 flex items-center justify-center flex-shrink-0 overflow-hidden">
+            <img src="josmar.jpg" class="w-full h-full object-cover object-top" alt="Josmar">
+          </div>
+          <div>
+            <p class="font-bebas text-lg text-silver-light leading-none">Josmar</p>
+            <p class="text-[10px] text-red-glow uppercase tracking-widest font-bold">Base Flamengo</p>
+          </div>
+        </div>
+        <div
+          class="bg-black-soft border border-red-brand/15 p-5 flex items-center gap-4 text-left hover:border-red-brand/40 transition-all duration-300">
+          <div
+            class="w-10 h-10 rounded-full bg-red-brand/20 flex items-center justify-center flex-shrink-0 overflow-hidden">
+            <img src="everaldo.jpg" class="w-full h-full object-cover object-top" alt="Everaldo">
+          </div>
+          <div>
+            <p class="font-bebas text-lg text-silver-light leading-none">Everaldo</p>
+            <p class="text-[10px] text-red-glow uppercase tracking-widest font-bold">Santa Cruz</p>
+          </div>
+        </div>
+        <div
+          class="bg-black-soft border border-red-brand/15 p-5 flex items-center gap-4 text-left hover:border-red-brand/40 transition-all duration-300">
+          <div
+            class="w-10 h-10 rounded-full bg-red-brand/20 flex items-center justify-center flex-shrink-0 overflow-hidden">
+            <img src="pedro-maycon.jpg" class="w-full h-full object-cover object-top" alt="Pedro Maycon">
+          </div>
+          <div>
+            <p class="font-bebas text-lg text-silver-light leading-none">Pedro Maycon</p>
+            <p class="text-[10px] text-red-glow uppercase tracking-widest font-bold">Ex-Santa Cruz</p>
+          </div>
+        </div>
+        <div
+          class="bg-black-soft border border-red-brand/15 p-5 flex items-center gap-4 text-left hover:border-red-brand/40 transition-all duration-300">
+          <div
+            class="w-10 h-10 rounded-full bg-red-brand/20 flex items-center justify-center flex-shrink-0 overflow-hidden">
+            <img src="edson-silva.jpg" class="w-full h-full object-cover object-top" alt="Edson Silva">
+          </div>
+          <div>
+            <p class="font-bebas text-lg text-silver-light leading-none">Edson Silva</p>
+            <p class="text-[10px] text-red-glow uppercase tracking-widest font-bold">Figueirense</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="py-24 bg-black-base relative overflow-hidden" id="sobre">
+    <div class="absolute top-0 right-0 w-1/2 h-full bg-red-brand/[0.02] -skew-x-12 translate-x-1/4"></div>
+    <div class="glow-red-small top-1/4 -right-20 opacity-30"></div>
+    <div class="max-w-6xl mx-auto px-6 relative z-10 fade-in-section">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="animate-fade-up">
+          <p class="text-[10px] tracking-[4px] uppercase text-red-glow font-bold mb-4">Sobre a academia</p>
+          <h2 class="font-bebas text-5xl md:text-7xl text-silver-light leading-none mb-8">Mais do que treino.<br>É <span
+              class="text-red-brand">transformação.</span></h2>
+          <div class="space-y-6 text-silver/70 text-xl leading-relaxed">
+            <p>A Academia Performar nasceu com um propósito claro: revelar talentos e guiar jovens atletas pelo caminho
+              certo até o futebol profissional. Nossa missão começa aqui, em Candeias, mas nossos olhos estão no cenário
+              nacional.</p>
+            <p>Com metodologia estruturada, profissionais qualificados e um ambiente de alto rendimento, oferecemos
+              muito mais do que um campo para jogar bola — oferecemos um projeto de vida completo para quem tem o sonho
+              de se tornar jogador profissional.</p>
+          </div>
+
+          <div
+            class="border-l-4 border-red-brand pl-6 my-10 italic text-xl text-silver-light/90 font-light leading-relaxed">
+            "Não formamos apenas jogadores de futebol. Formamos atletas completos, prontos para os desafios do futebol
+            profissional — dentro e fora das quatro linhas."
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div
+            class="bg-black-soft border border-white/5 border-l-4 border-l-red-brand p-6 hover:border-red-brand/40 transition-all duration-300">
+            <h4
+              class="font-barlow-cond text-red-glow text-sm tracking-widest uppercase mb-2 font-bold flex items-center gap-2">
+              <i class="fas fa-trophy"></i> Alto Rendimento
+            </h4>
+            <p class="text-xs text-silver/50 leading-relaxed">Treinamentos baseados em metodologia profissional, com
+              foco em performance real.</p>
+          </div>
+          <div
+            class="bg-black-soft border border-white/5 border-l-4 border-l-red-brand p-6 hover:border-red-brand/40 transition-all duration-300">
+            <h4
+              class="font-barlow-cond text-red-glow text-sm tracking-widest uppercase mb-2 font-bold flex items-center gap-2">
+              <i class="fas fa-bullseye"></i> Foco no Profissional
+            </h4>
+            <p class="text-xs text-silver/50 leading-relaxed">Preparamos cada atleta para as exigências das grandes
+              categorias de base.</p>
+          </div>
+          <div
+            class="bg-black-soft border border-white/5 border-l-4 border-l-red-brand p-6 hover:border-red-brand/40 transition-all duration-300">
+            <h4
+              class="font-barlow-cond text-red-glow text-sm tracking-widest uppercase mb-2 font-bold flex items-center gap-2">
+              <i class="fas fa-users"></i> Sub-7 ao Sub-17
+            </h4>
+            <p class="text-xs text-silver/50 leading-relaxed">Estrutura focada em categorias de base, atendendo atletas
+              dos 7 aos 17 anos com programas personalizados.</p>
+          </div>
+          <div
+            class="bg-black-soft border border-white/5 border-l-4 border-l-red-brand p-6 hover:border-red-brand/40 transition-all duration-300">
+            <h4
+              class="font-barlow-cond text-red-glow text-sm tracking-widest uppercase mb-2 font-bold flex items-center gap-2">
+              <i class="fas fa-map-marker-alt"></i> Arena Society
+            </h4>
+            <p class="text-xs text-silver/50 leading-relaxed">Localização privilegiada no coração de Candeias-PE, com
+              campos de alta qualidade.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUNDADOR -->
+  <section class="py-32 bg-black-base relative overflow-hidden border-t border-red-brand/10" id="fundador">
+    <div class="absolute inset-0 bg-dot-pattern opacity-10"></div>
+    <!-- Decorate red glows -->
+    <div class="glow-red top-0 left-0 opacity-20"></div>
+    <div class="glow-red-small bottom-0 right-0 opacity-30"></div>
+
+    <div class="max-w-7xl mx-auto px-6 relative z-10 fade-in-section">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+
+        <!-- Foto Premium -->
+        <div class="lg:col-span-5 relative group">
+          <!-- Backing glow frame -->
+          <div
+            class="absolute -inset-4 border border-red-brand/20 translate-x-4 translate-y-4 transition-transform duration-500 group-hover:translate-x-2 group-hover:translate-y-2 z-0 hidden md:block">
+          </div>
+          <div
+            class="absolute -inset-4 bg-red-brand/5 backdrop-blur-sm -translate-x-2 -translate-y-2 transition-transform duration-500 z-0 hidden md:block">
+          </div>
+
+          <div
+            class="relative z-10 h-[600px] overflow-hidden border border-white/10 shadow-[0_20px_50px_rgba(0,0,0,0.8)]">
+            <img src="carlos-jr2.jpeg" Carlos Junior - Fundador"
+              class="w-full h-full object-cover object-center grayscale hover:grayscale-0 transition-all duration-700 hover:scale-105">
+
+            <!-- Floating glass badge inside image -->
+            <div
+              class="absolute bottom-6 left-6 right-6 bg-black-base/80 backdrop-blur-lg border border-white/10 p-5 shadow-2xl transform translate-y-2 group-hover:translate-y-0 transition-all duration-500">
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-12 h-12 rounded-full bg-red-brand/20 border border-red-brand/50 flex items-center justify-center flex-shrink-0 text-red-glow">
+                  <i class="fas fa-medal text-xl"></i>
+                </div>
+                <div>
+                  <h3 class="font-bebas text-3xl text-white leading-none mb-1">Carlos Junior</h3>
+                  <p class="text-red-glow font-barlow-cond uppercase tracking-widest text-[10px] font-bold">Fundador &
+                    Diretor Técnico</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Texto & Credibilidade -->
+        <div class="lg:col-span-7 relative">
+          <!-- Large subtle quote mark in background -->
+          <div class="absolute -top-16 -left-10 text-9xl font-serif text-white/[0.02] pointer-events-none select-none">"
+          </div>
+
+          <div class="flex items-center gap-4 mb-6">
+            <div class="h-px w-12 bg-red-brand"></div>
+            <p class="text-[10px] tracking-[4px] uppercase text-red-glow font-bold">A Liderança</p>
+          </div>
+
+          <h2 class="font-bebas text-6xl md:text-8xl text-silver-light leading-none mb-8">A visão por trás da <br><span
+              class="text-red-brand">Performar</span></h2>
+
+          <div class="space-y-6 text-silver/60 text-lg leading-relaxed mb-10 font-light">
+            <p>Carlos Junior é o nome e o coração por trás do sucesso da Academia Performar. Com uma vida inteira
+              dedicada ao futebol, ele construiu este projeto com um propósito inabalável: dar aos jovens talentos de
+              Candeias e região uma plataforma real de desenvolvimento e visibilidade.</p>
+            <p>Sua metodologia é conhecida por aliar o mais alto rigor técnico do futebol moderno a um cuidado humano
+              excepcional. Para Carlos, formar um atleta de alto rendimento começa por formar um cidadão de caráter.</p>
+          </div>
+
+          <!-- Credibility badges -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-10">
+            <div
+              class="flex items-start gap-4 p-4 bg-black-soft/50 border border-white/5 hover:border-red-brand/30 transition-colors">
+              <i class="fas fa-certificate text-red-glow text-2xl mt-1"></i>
+              <div>
+                <h4 class="font-barlow-cond text-white tracking-widest uppercase font-bold text-sm">Especialista</h4>
+                <p class="text-xs text-silver/50 mt-1">Formação em categorias de base e alto rendimento.</p>
+              </div>
+            </div>
+            <div
+              class="flex items-start gap-4 p-4 bg-black-soft/50 border border-white/5 hover:border-red-brand/30 transition-colors">
+              <i class="fas fa-eye text-red-glow text-2xl mt-1"></i>
+              <div>
+                <h4 class="font-barlow-cond text-white tracking-widest uppercase font-bold text-sm">Olheiro Técnico</h4>
+                <p class="text-xs text-silver/50 mt-1">Conexão direta com clubes parceiros como o Íbis FC.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative pl-8 py-2">
+            <div class="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-red-glow to-red-brand/20"></div>
+            <p class="italic text-2xl text-silver-light/90 font-light leading-relaxed">
+              "Meu maior troféu não fica na estante. Meu maior troféu é ver nossos garotos assinando seus primeiros
+              contratos profissionais e mudando a história das suas famílias."
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- METODOLOGIA -->
+  <section class="py-24 bg-black-medium relative overflow-hidden" id="metodologia">
+    <div class="absolute inset-0 bg-grid-pattern opacity-20"></div>
+    <div class="glow-red-small bottom-0 -left-20 opacity-20"></div>
+    <div class="max-w-6xl mx-auto px-6 relative z-10 fade-in-section">
+      <div class="text-center mb-16">
+        <p class="text-[10px] tracking-[4px] uppercase text-red-glow font-bold mb-4">Como trabalhamos</p>
+        <h2 class="font-bebas text-5xl md:text-7xl text-silver-light mb-6">Do sonho ao
+          <span class="text-red-glow light-sweep block md:inline"> Profissional</span>
+        </h2>
+        <p class="text-silver/60 max-w-2xl mx-auto text-xl italic">Nossa metodologia é baseada nos pilares que formam
+          atletas completos e prontos para o mercado profissional.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div
+          class="bg-black-soft p-10 border border-white/5 relative group hover:border-red-brand/40 transition-all duration-500 overflow-hidden">
+          <span
+            class="absolute -top-4 -right-2 font-bebas text-8xl text-red-brand/5 group-hover:text-red-brand/10 transition-colors duration-500">01</span>
+          <div class="text-4xl mb-6 text-red-brand"><i class="fas fa-brain"></i></div>
+          <h3 class="font-barlow-cond text-xl text-silver-light tracking-widest uppercase mb-4 font-bold">Avaliação &
+            Diagnóstico</h3>
+          <p class="text-silver/50 text-base leading-relaxed">Mapeamos o perfil técnico, físico e mental de cada atleta
+            para criar um plano individualizado.</p>
+        </div>
+        <div
+          class="bg-black-soft p-10 border border-white/5 relative group hover:border-red-brand/40 transition-all duration-500 overflow-hidden">
+          <span
+            class="absolute -top-4 -right-2 font-bebas text-8xl text-red-brand/5 group-hover:text-red-brand/10 transition-colors duration-500">02</span>
+          <div class="text-4xl mb-6 text-red-brand"><i class="fas fa-bolt"></i></div>
+          <h3 class="font-barlow-cond text-xl text-silver-light tracking-widest uppercase mb-4 font-bold">Técnico-Tático
+          </h3>
+          <p class="text-silver/50 text-base leading-relaxed">Sessões focadas em fundamentos, posicionamento e
+            habilidades específicas de cada posição.</p>
+        </div>
+        <div
+          class="bg-black-soft p-10 border border-white/5 relative group hover:border-red-brand/40 transition-all duration-500 overflow-hidden">
+          <span
+            class="absolute -top-4 -right-2 font-bebas text-8xl text-red-brand/5 group-hover:text-red-brand/10 transition-colors duration-500">03</span>
+          <div class="text-4xl mb-6 text-red-brand"><i class="fas fa-dumbbell"></i></div>
+          <h3 class="font-barlow-cond text-xl text-silver-light tracking-widest uppercase mb-4 font-bold">Preparação
+            Física</h3>
+          <p class="text-silver/50 text-base leading-relaxed">Condicionamento adequado à faixa etária, com foco em
+            resistência e velocidade.</p>
+        </div>
+        <div
+          class="bg-black-soft p-10 border border-white/5 relative group hover:border-red-brand/40 transition-all duration-500 overflow-hidden">
+          <span
+            class="absolute -top-4 -right-2 font-bebas text-8xl text-red-brand/5 group-hover:text-red-brand/10 transition-colors duration-500">04</span>
+          <div class="text-4xl mb-6 text-red-brand"><i class="fas fa-running"></i></div>
+          <h3 class="font-barlow-cond text-xl text-silver-light tracking-widest uppercase mb-4 font-bold">Competições
+          </h3>
+          <p class="text-silver/50 text-base leading-relaxed">Participação em torneios e jogos-treino para desenvolver
+            experiência competitiva real.</p>
+        </div>
+        <div
+          class="bg-black-soft p-10 border border-white/5 relative group hover:border-red-brand/40 transition-all duration-500 overflow-hidden">
+          <span
+            class="absolute -top-4 -right-2 font-bebas text-8xl text-red-brand/5 group-hover:text-red-brand/10 transition-colors duration-500">05</span>
+          <div class="text-4xl mb-6 text-red-brand"><i class="fas fa-star"></i></div>
+          <h3 class="font-barlow-cond text-xl text-silver-light tracking-widest uppercase mb-4 font-bold">Visibilidade
+          </h3>
+          <p class="text-silver/50 text-base leading-relaxed">Filiação ao Ibis FC abre portas para peneiras e
+            oportunidades em categorias de base.</p>
+        </div>
+        <div
+          class="bg-black-soft p-10 border border-white/5 relative group hover:border-red-brand/40 transition-all duration-500 overflow-hidden">
+          <span
+            class="absolute -top-4 -right-2 font-bebas text-8xl text-red-brand/5 group-hover:text-red-brand/10 transition-colors duration-500">06</span>
+          <div class="text-4xl mb-6 text-red-brand"><i class="fas fa-rocket"></i></div>
+          <h3 class="font-barlow-cond text-xl text-silver-light tracking-widest uppercase mb-4 font-bold">Encaminhamento
+          </h3>
+          <p class="text-silver/50 text-base leading-relaxed">Acompanhamento completo até a inserção no futebol
+            profissional.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IBIS -->
+  <section
+    class="bg-gradient-to-br from-black-base via-red-dark/5 to-black-base py-24 border-y border-red-brand/10 relative overflow-hidden"
+    id="ibis">
+    <div class="absolute inset-0 bg-dot-pattern opacity-20"></div>
+    <div class="max-w-6xl mx-auto px-6 relative z-10 fade-in-section">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <div class="flex items-center gap-6 mb-10 group">
+            <div
+              class="h-20 w-20 bg-white p-2 border-2 border-red-brand rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-500 shadow-[0_0_20px_rgba(192,0,26,0.3)]">
+              <img src="ÍbisSC.png" alt="Íbis SC Logo" class="w-full h-full object-contain">
+            </div>
+            <div>
+              <h3 class="font-bebas text-2xl text-silver-light tracking-wider">Ibis Futebol Clube</h3>
+              <span class="text-[10px] tracking-[3px] uppercase text-red-glow font-bold">Parceiro Oficial ·
+                Recife-PE</span>
+            </div>
+          </div>
+
+          <p class="text-[10px] tracking-[4px] uppercase text-red-glow font-bold mb-4">Filiação oficial</p>
+          <h2 class="font-bebas text-5xl md:text-7xl text-silver-light leading-none mb-8">Uma porta aberta<br>para o
+            <span class="text-red-brand light-sweep">futebol real.</span>
+          </h2>
+
+          <div class="space-y-6 text-silver/80 text-xl leading-relaxed">
+            <p>A parceria com o Ibis Futebol Clube é muito mais do que uma filiação — é uma ponte direta entre o nosso
+              trabalho em Candeias e o futebol profissional pernambucano. Isso significa que nossos atletas têm
+              visibilidade real perante um clube formador.</p>
+            <p>Essa conexão garante que os talentos desenvolvidos aqui na Performar tenham oportunidades concretas de
+              dar o próximo passo na carreira.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 gap-4">
+          <div
+            class="bg-red-brand/5 border border-red-brand/20 p-6 flex gap-6 items-start hover:bg-red-brand/10 transition-all duration-300">
+            <i class="fas fa-check-circle text-red-glow text-2xl mt-1"></i>
+            <div>
+              <h4 class="font-barlow-cond text-silver-light tracking-widest uppercase mb-1 font-bold text-lg">
+                Credibilidade no cenário</h4>
+              <p class="text-sm text-silver/50 leading-relaxed">Estar filiado ao Ibis FC coloca nossa academia no radar
+                de olheiros e clubes.</p>
+            </div>
+          </div>
+          <div
+            class="bg-red-brand/5 border border-red-brand/20 p-6 flex gap-6 items-start hover:bg-red-brand/10 transition-all duration-300">
+            <i class="fas fa-check-circle text-red-glow text-2xl mt-1"></i>
+            <div>
+              <h4 class="font-barlow-cond text-silver-light tracking-widest uppercase mb-1 font-bold text-lg">Peneiras
+                oficiais</h4>
+              <p class="text-sm text-silver/50 leading-relaxed">Acesso facilitado a avaliações e processos seletivos do
+                clube.</p>
+            </div>
+          </div>
+          <div
+            class="bg-red-brand/5 border border-red-brand/20 p-6 flex gap-6 items-start hover:bg-red-brand/10 transition-all duration-300">
+            <i class="fas fa-check-circle text-red-glow text-2xl mt-1"></i>
+            <div>
+              <h4 class="font-barlow-cond text-silver-light tracking-widest uppercase mb-1 font-bold text-lg">Suporte
+                Técnico</h4>
+              <p class="text-sm text-silver/50 leading-relaxed">Metodologia alinhada aos padrões do futebol profissional
+                pernambucano.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROVA SOCIAL (ATLETAS) -->
+  <section class="bg-black-medium py-24 overflow-hidden" id="atletas">
+    <div class="max-w-6xl mx-auto px-6 fade-in-section">
+      <div class="text-center mb-16">
+        <p class="text-[10px] tracking-[4px] uppercase text-red-glow font-bold mb-4">Nossos frutos</p>
+        <h2 class="font-bebas text-5xl md:text-7xl text-silver-light mb-6">Do terrão ao <span
+            class="text-red-brand light-sweep">profissional</span></h2>
+        <p class="text-silver/60 max-w-2xl mx-auto text-xl italic">Atletas que iniciaram sua jornada conosco e hoje
+          brilham no futebol profissional.</p>
+      </div>
+
+      <!-- Carousel Wrapper -->
+      <div class="relative" id="athletes-carousel">
+        <!-- Track -->
+        <div class="overflow-hidden">
+          <div class="flex transition-transform duration-700 ease-in-out" id="athletes-track">
+            <!-- Atleta 1 -->
+            <div class="athlete-card px-4">
+              <div class="relative h-[520px] overflow-hidden border-b-4 border-red-brand group cursor-pointer">
+                <img src="BAGGIO_1_flamengo_desportiva_111015.jpg"
+                  class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100"
+                  alt="Atleta Douglas Baggio">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-8">
+                  <div class="athlete-tag">
+                    <span>★</span> Ex-Aluno Performar
+                  </div>
+                  <h3 class="font-bebas text-5xl text-white leading-none mb-2">Douglas Baggio</h3>
+                  <p class="font-barlow text-silver/70 text-lg leading-relaxed mb-3">Atacante formado na nossa base, que
+                    brilhou e ganhou destaque no futebol nacional.</p>
+                  <div class="flex items-center gap-2">
+                    <i class="fas fa-shield-alt text-red-glow"></i>
+                    <span class="font-barlow-cond uppercase tracking-widest text-base font-bold text-white">Destaque:
+                      <span class="text-red-glow">Ex-Flamengo</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Atleta 2 -->
+            <div class="athlete-card px-4">
+              <div class="relative h-[520px] overflow-hidden border-b-4 border-red-brand group cursor-pointer">
+                <img src="Romulo ex bahia.jpg"
+                  class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100"
+                  alt="Atleta Rômulo">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-8">
+                  <div class="athlete-tag">
+                    <span>★</span> Ex-Aluno Performar
+                  </div>
+                  <h3 class="font-bebas text-5xl text-white leading-none mb-2">Rômulo</h3>
+                  <p class="font-barlow text-silver/70 text-lg leading-relaxed mb-3">Talento da nossa academia com
+                    passagem marcante no futebol nordestino.</p>
+                  <div class="flex items-center gap-2">
+                    <i class="fas fa-shield-alt text-red-glow"></i>
+                    <span class="font-barlow-cond uppercase tracking-widest text-base font-bold text-white">Destaque:
+                      <span class="text-red-glow">Ex-Bahia</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Atleta 3 -->
+            <div class="athlete-card px-4">
+              <div class="relative h-[520px] overflow-hidden border-b-4 border-red-brand group cursor-pointer">
+                <img src="Otavio-Porto.jpeg"
+                  class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100"
+                  alt="Atleta Otávio">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-8">
+                  <div class="athlete-tag">
+                    <span>★</span> Ex-Aluno Performar
+                  </div>
+                  <h3 class="font-bebas text-5xl text-white leading-none mb-2">Otávio</h3>
+                  <p class="font-barlow text-silver/70 text-lg leading-relaxed mb-3">Meio-campista revelado pela
+                    Performar, alcançando o mais alto nível europeu.</p>
+                  <div class="flex items-center gap-2">
+                    <i class="fas fa-shield-alt text-red-glow"></i>
+                    <span class="font-barlow-cond uppercase tracking-widest text-base font-bold text-white">Hoje no:
+                      <span class="text-red-glow">Porto FC</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Atleta 4 -->
+            <div class="athlete-card px-4">
+              <div class="relative h-[520px] overflow-hidden border-b-4 border-red-brand group cursor-pointer">
+                <img src="raniel.webp"
+                  class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100"
+                  alt="Atleta Raniel">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-8">
+                  <div class="athlete-tag">
+                    <span>★</span> Ex-Aluno Performar
+                  </div>
+                  <h3 class="font-bebas text-5xl text-white leading-none mb-2">Raniel</h3>
+                  <p class="font-barlow text-silver/70 text-lg leading-relaxed mb-3">Atacante que despontou nas
+                    categorias de base e ganhou projeção no futebol pernambucano.</p>
+                  <div class="flex items-center gap-2">
+                    <i class="fas fa-shield-alt text-red-glow"></i>
+                    <span class="font-barlow-cond uppercase tracking-widest text-base font-bold text-white">Destaque:
+                      <span class="text-red-glow">Ex-Santa Cruz</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Atleta 5 -->
+            <div class="athlete-card px-4">
+              <div class="relative h-[520px] overflow-hidden border-b-4 border-red-brand group cursor-pointer">
+                <img src="josmar.jpg"
+                  class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100"
+                  alt="Atleta Josmar">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-8">
+                  <div class="athlete-tag">
+                    <span>★</span> Ex-Aluno Performar
+                  </div>
+                  <h3 class="font-bebas text-5xl text-white leading-none mb-2">Josmar</h3>
+                  <p class="font-barlow text-silver/70 text-lg leading-relaxed mb-3">Jovem promessa desenvolvendo seu
+                    enorme potencial em um dos maiores clubes do país.</p>
+                  <div class="flex items-center gap-2">
+                    <i class="fas fa-shield-alt text-red-glow"></i>
+                    <span class="font-barlow-cond uppercase tracking-widest text-base font-bold text-white">Destaque:
+                      <span class="text-red-glow">Base Flamengo</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Atleta 6 -->
+            <div class="athlete-card px-4">
+              <div class="relative h-[520px] overflow-hidden border-b-4 border-red-brand group cursor-pointer">
+                <img src="everaldo.jpg"
+                  class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100"
+                  alt="Atleta Everaldo">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-8">
+                  <div class="athlete-tag">
+                    <span>★</span> Ex-Aluno Performar
+                  </div>
+                  <h3 class="font-bebas text-5xl text-white leading-none mb-2">Everaldo</h3>
+                  <p class="font-barlow text-silver/70 text-lg leading-relaxed mb-3">Atacante veloz que despontou com
+                    destaque no cenário do futebol pernambucano.</p>
+                  <div class="flex items-center gap-2">
+                    <i class="fas fa-shield-alt text-red-glow"></i>
+                    <span class="font-barlow-cond uppercase tracking-widest text-base font-bold text-white">Destaque:
+                      <span class="text-red-glow">Santa Cruz</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Atleta 7 -->
+            <div class="athlete-card px-4">
+              <div class="relative h-[520px] overflow-hidden border-b-4 border-red-brand group cursor-pointer">
+                <img src="pedro-maycon.jpg"
+                  class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100"
+                  alt="Atleta Pedro Maycon">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-8">
+                  <div class="athlete-tag">
+                    <span>★</span> Ex-Aluno Performar
+                  </div>
+                  <h3 class="font-bebas text-5xl text-white leading-none mb-2">Pedro Maycon</h3>
+                  <p class="font-barlow text-silver/70 text-lg leading-relaxed mb-3">Talento lapidado em nossa
+                    metodologia que alcançou o alto rendimento nos gramados.</p>
+                  <div class="flex items-center gap-2">
+                    <i class="fas fa-shield-alt text-red-glow"></i>
+                    <span class="font-barlow-cond uppercase tracking-widest text-base font-bold text-white">Destaque:
+                      <span class="text-red-glow">Ex-Santa Cruz</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Atleta 8 -->
+            <div class="athlete-card px-4">
+              <div class="relative h-[520px] overflow-hidden border-b-4 border-red-brand group cursor-pointer">
+                <img src="edson-silva.jpg"
+                  class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100"
+                  alt="Atleta Edson Silva">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-8">
+                  <div class="athlete-tag">
+                    <span>★</span> Ex-Aluno Performar
+                  </div>
+                  <h3 class="font-bebas text-5xl text-white leading-none mb-2">Edson Silva</h3>
+                  <p class="font-barlow text-silver/70 text-lg leading-relaxed mb-3">Atleta com imenso vigor físico e
+                    técnico projetado nacionalmente rumo ao sul do país.</p>
+                  <div class="flex items-center gap-2">
+                    <i class="fas fa-shield-alt text-red-glow"></i>
+                    <span class="font-barlow-cond uppercase tracking-widest text-base font-bold text-white">Destaque:
+                      <span class="text-red-glow">Figueirense</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Prev/Next Buttons -->
+        <button id="athletes-prev"
+          class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 md:-translate-x-6 w-12 h-12 bg-black/80 border border-red-brand/40 text-red-glow flex items-center justify-center hover:bg-red-brand hover:text-white transition-all duration-300 z-10">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button id="athletes-next"
+          class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 md:translate-x-6 w-12 h-12 bg-black/80 border border-red-brand/40 text-red-glow flex items-center justify-center hover:bg-red-brand hover:text-white transition-all duration-300 z-10">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <!-- Dots -->
+      <div class="flex justify-center gap-3 mt-10" id="athletes-dots">
+        <button class="athlete-dot w-10 h-1 bg-red-brand transition-all duration-300"></button>
+        <button class="athlete-dot w-4 h-1 bg-silver/20 transition-all duration-300"></button>
+        <button class="athlete-dot w-4 h-1 bg-silver/20 transition-all duration-300"></button>
+        <button class="athlete-dot w-4 h-1 bg-silver/20 transition-all duration-300"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCALIZAÇÃO -->
+  <section id="local" class="py-24 bg-black-base">
+    <div class="max-w-6xl mx-auto px-6 fade-in-section">
+      <p class="text-[10px] tracking-[4px] uppercase text-red-glow font-bold mb-4">Onde estamos</p>
+      <h2 class="font-bebas text-5xl md:text-7xl text-silver-light mb-16">Venha nos
+        <span class="text-red-glow light-sweep block md:inline"> conhecer</span>
+      </h2>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+        <div class="space-y-6">
+          <div class="bg-black-soft p-8 border border-white/5 relative group">
+            <div class="flex gap-4 items-start">
+              <i class="fas fa-map-marker-alt text-red-brand text-2xl mt-1"></i>
+              <div>
+                <h3 class="font-barlow-cond text-xl text-silver-light tracking-widest uppercase mb-1 font-bold">Arena
+                  Society Candeias</h3>
+                <p class="text-silver/50 text-sm">Rua Coronel Kléber de Andrade, 1009</p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-black-soft p-8 border border-white/5 relative group">
+            <div class="flex gap-4 items-start">
+              <i class="fas fa-clock text-red-brand text-2xl mt-1"></i>
+              <div>
+                <h3 class="font-barlow-cond text-xl text-silver-light tracking-widest uppercase mb-1 font-bold">Horários
+                  das Turmas</h3>
+                <p class="text-silver/50 text-sm">Seg, Qua e Sex — 15:30 às 18:30 (Tarde)</p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-black-soft p-8 border border-white/5 relative group">
+            <div class="flex gap-4 items-start">
+              <i class="fas fa-users text-red-brand text-2xl mt-1"></i>
+              <div>
+                <h3 class="font-barlow-cond text-xl text-silver-light tracking-widest uppercase mb-1 font-bold">Vagas
+                  Abertas</h3>
+                <p class="text-silver/50 text-sm">Categorias do Sub-7 ao Sub-17</p>
+              </div>
+            </div>
+          </div>
+          <a href="https://maps.google.com/?q=Arena+Society+Candeias+PE" target="_blank"
+            class="btn-primary w-full text-center">Ver no Google Maps</a>
+        </div>
+
+        <div class="relative h-[450px] bg-black-soft border border-red-brand/30 overflow-hidden group p-1">
+          <iframe
+            src="https://maps.google.com/maps?q=Rua%20Coronel%20Kl%C3%A9ber%20de%20Andrade,%201009%20-%20Candeias,%20PE&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="100%"
+            style="border:0; filter: invert(90%) hue-rotate(180deg) brightness(85%) contrast(85%);" allowfullscreen=""
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+
+          <!-- Overlay para evitar zoom acidental no scroll, some no hover -->
+          <div
+            class="absolute inset-0 bg-black/20 pointer-events-none group-hover:bg-transparent transition-all duration-500">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="bg-black-medium py-24 relative overflow-hidden" id="faq">
+    <div class="absolute inset-0 bg-grid-pattern opacity-10"></div>
+    <div class="max-w-4xl mx-auto px-6 relative z-10 fade-in-section">
+      <div class="text-center mb-16">
+        <p class="text-[10px] tracking-[4px] uppercase text-red-glow font-bold mb-4">Tire suas dúvidas</p>
+        <h2 class="font-bebas text-5xl md:text-7xl text-silver-light mb-6">Perguntas <span
+            class="text-red-brand light-sweep">Frequentes</span></h2>
+      </div>
+
+      <div class="space-y-4" id="faq-list">
+
+        <div class="faq-item border border-white/5 overflow-hidden">
+          <button
+            class="faq-btn w-full flex items-center justify-between p-6 text-left bg-black-soft hover:bg-black-soft/80 transition-colors duration-300"
+            onclick="toggleFaq(this)">
+            <span class="font-barlow-cond text-lg text-silver-light uppercase tracking-wider font-bold pr-4">Qual a
+              idade mínima para participar?</span>
+            <i class="fas fa-plus text-red-glow flex-shrink-0 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-answer hidden px-6 pb-6 text-silver/70 text-lg leading-relaxed bg-black-soft">
+            Atendemos atletas a partir dos 7 anos de idade, com turmas organizadas por faixa etária: Sub-7, Sub-9,
+            Sub-11, Sub-13, Sub-15 e Sub-17.
+          </div>
+        </div>
+
+        <div class="faq-item border border-white/5 overflow-hidden">
+          <button
+            class="faq-btn w-full flex items-center justify-between p-6 text-left bg-black-soft hover:bg-black-soft/80 transition-colors duration-300"
+            onclick="toggleFaq(this)">
+            <span class="font-barlow-cond text-lg text-silver-light uppercase tracking-wider font-bold pr-4">Como
+              funciona a aula experimental gratuita?</span>
+            <i class="fas fa-plus text-red-glow flex-shrink-0 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-answer hidden px-6 pb-6 text-silver/70 text-lg leading-relaxed bg-black-soft">
+            A aula experimental é 100% gratuita e sem compromisso. Basta entrar em contato pelo WhatsApp ou Instagram
+            para agendar o dia e horário. O atleta participa de uma sessão completa de treinamento e conhece nossa
+            metodologia na prática.
+          </div>
+        </div>
+
+        <div class="faq-item border border-white/5 overflow-hidden">
+          <button
+            class="faq-btn w-full flex items-center justify-between p-6 text-left bg-black-soft hover:bg-black-soft/80 transition-colors duration-300"
+            onclick="toggleFaq(this)">
+            <span class="font-barlow-cond text-lg text-silver-light uppercase tracking-wider font-bold pr-4">Quais os
+              dias e horários dos treinos?</span>
+            <i class="fas fa-plus text-red-glow flex-shrink-0 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-answer hidden px-6 pb-6 text-silver/70 text-lg leading-relaxed bg-black-soft">
+            Os treinos ocorrem às Segundas, Quartas e Sextas-feiras, exclusivamente no período da tarde (das 15:30 às
+            18:30), na Arena Society em Candeias-PE.
+          </div>
+        </div>
+
+        <div class="faq-item border border-white/5 overflow-hidden">
+          <button
+            class="faq-btn w-full flex items-center justify-between p-6 text-left bg-black-soft hover:bg-black-soft/80 transition-colors duration-300"
+            onclick="toggleFaq(this)">
+            <span class="font-barlow-cond text-lg text-silver-light uppercase tracking-wider font-bold pr-4">Meu filho
+              tem chances reais de virar profissional?</span>
+            <i class="fas fa-plus text-red-glow flex-shrink-0 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-answer hidden px-6 pb-6 text-silver/70 text-lg leading-relaxed bg-black-soft">
+            Nossa parceria com o Ibis Futebol Clube garante visibilidade real para nossos atletas. Já temos 4 ex-alunos
+            atuando em clubes profissionais pernambucanos. A Performar é o caminho mais curto entre o sonho e o
+            profissional.
+          </div>
+        </div>
+
+        <div class="faq-item border border-white/5 overflow-hidden">
+          <button
+            class="faq-btn w-full flex items-center justify-between p-6 text-left bg-black-soft hover:bg-black-soft/80 transition-colors duration-300"
+            onclick="toggleFaq(this)">
+            <span class="font-barlow-cond text-lg text-silver-light uppercase tracking-wider font-bold pr-4">Qual o
+              valor da mensalidade?</span>
+            <i class="fas fa-plus text-red-glow flex-shrink-0 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-answer hidden px-6 pb-6 text-silver/70 text-lg leading-relaxed bg-black-soft">
+            Os valores variam conforme a categoria e o número de sessões semanais. Entre em contato pelo WhatsApp para
+            receber uma proposta personalizada. Temos condições especiais para inscrições realizadas neste mês.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- AVALIAÇÕES -->
+  <section class="bg-black-base py-24 border-t border-white/5 relative overflow-hidden" id="avaliacoes">
+    <div class="absolute inset-0 bg-dot-pattern opacity-10"></div>
+    <div class="glow-red -bottom-1/4 -right-1/4 opacity-20"></div>
+    <div class="max-w-6xl mx-auto px-6 relative z-10 fade-in-section">
+      <div class="text-center mb-16">
+        <p class="text-[10px] tracking-[4px] uppercase text-red-glow font-bold mb-4">O que dizem sobre nós</p>
+        <h2 class="font-bebas text-5xl md:text-7xl text-silver-light mb-4">Avaliações <span
+            class="text-red-brand light-sweep">Reais</span></h2>
+        <p class="text-silver/50 text-lg max-w-xl mx-auto">Pais e atletas que viveram a experiência Performar na
+          prática.</p>
+        <!-- Média geral -->
+        <div class="inline-flex items-center gap-3 mt-6 bg-black-soft border border-red-brand/20 px-6 py-3">
+          <span class="font-bebas text-4xl text-red-glow light-sweep">5.0</span>
+          <div>
+            <div class="flex gap-1 text-yellow-400 text-lg">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="text-[10px] text-silver/40 uppercase tracking-widest mt-0.5">Avaliação média · +30 reviews</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Avaliação 1 -->
+        <div
+          class="bg-black-soft border border-white/5 border-t-2 border-t-red-brand p-8 relative group hover:border-red-brand/30 transition-all duration-300">
+          <div class="absolute top-6 right-8 text-red-brand/10 text-6xl font-serif leading-none">"</div>
+          <div class="flex gap-1 text-yellow-400 text-sm mb-4">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+              class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="text-silver/70 text-base leading-relaxed mb-6 relative z-10">
+            "Meu filho entrou na Performar com 9 anos sem saber nada de tática. Em menos de 1 ano, foi convocado para
+            uma peneira do Ibis. O trabalho deles é sério e diferenciado."
+          </p>
+          <div class="flex items-center gap-3 pt-4 border-t border-white/5">
+            <div class="w-10 h-10 rounded-full bg-red-brand/20 flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-user text-red-glow text-sm"></i>
+            </div>
+            <div>
+              <p class="font-barlow-cond text-silver-light font-bold uppercase tracking-wider text-sm">Carlos Mendes</p>
+              <p class="text-[10px] text-red-glow uppercase tracking-widest">Pai do Atleta · Sub-11</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Avaliação 2 -->
+        <div
+          class="bg-black-soft border border-white/5 border-t-2 border-t-red-brand p-8 relative group hover:border-red-brand/30 transition-all duration-300">
+          <div class="absolute top-6 right-8 text-red-brand/10 text-6xl font-serif leading-none">"</div>
+          <div class="flex gap-1 text-yellow-400 text-sm mb-4">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+              class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="text-silver/70 text-base leading-relaxed mb-6 relative z-10">
+            "Treinei na Performar por 2 anos e aprendi muito mais do que futebol. Aprendi disciplina, responsabilidade e
+            como me comportar em campo e fora dele. Os professores são incríveis."
+          </p>
+          <div class="flex items-center gap-3 pt-4 border-t border-white/5">
+            <div class="w-10 h-10 rounded-full bg-red-brand/20 flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-user text-red-glow text-sm"></i>
+            </div>
+            <div>
+              <p class="font-barlow-cond text-silver-light font-bold uppercase tracking-wider text-sm">Felipe Araújo</p>
+              <p class="text-[10px] text-red-glow uppercase tracking-widest">Ex-Atleta · Sub-15</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Avaliação 3 -->
+        <div
+          class="bg-black-soft border border-white/5 border-t-2 border-t-red-brand p-8 relative group hover:border-red-brand/30 transition-all duration-300">
+          <div class="absolute top-6 right-8 text-red-brand/10 text-6xl font-serif leading-none">"</div>
+          <div class="flex gap-1 text-yellow-400 text-sm mb-4">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+              class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="text-silver/70 text-base leading-relaxed mb-6 relative z-10">
+            "A estrutura e o carinho com as crianças me surpreenderam. Minha filha adora treinar lá. A metodologia é
+            profissional, mas nunca perde o lado humano."
+          </p>
+          <div class="flex items-center gap-3 pt-4 border-t border-white/5">
+            <div class="w-10 h-10 rounded-full bg-red-brand/20 flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-user text-red-glow text-sm"></i>
+            </div>
+            <div>
+              <p class="font-barlow-cond text-silver-light font-bold uppercase tracking-wider text-sm">Patrícia Souza
+              </p>
+              <p class="text-[10px] text-red-glow uppercase tracking-widest">Mãe da Atleta · Sub-9</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Avaliação 4 -->
+        <div
+          class="bg-black-soft border border-white/5 border-t-2 border-t-red-brand p-8 relative group hover:border-red-brand/30 transition-all duration-300">
+          <div class="absolute top-6 right-8 text-red-brand/10 text-6xl font-serif leading-none">"</div>
+          <div class="flex gap-1 text-yellow-400 text-sm mb-4">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+              class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="text-silver/70 text-base leading-relaxed mb-6 relative z-10">
+            "Melhor academia de futebol base de Pernambuco, sem dúvida. A filiação ao Ibis FC faz toda diferença — dá
+            visibilidade real para quem quer seguir carreira."
+          </p>
+          <div class="flex items-center gap-3 pt-4 border-t border-white/5">
+            <div class="w-10 h-10 rounded-full bg-red-brand/20 flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-user text-red-glow text-sm"></i>
+            </div>
+            <div>
+              <p class="font-barlow-cond text-silver-light font-bold uppercase tracking-wider text-sm">Roberto Lima</p>
+              <p class="text-[10px] text-red-glow uppercase tracking-widest">Pai do Atleta · Sub-13</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Avaliação 5 -->
+        <div
+          class="bg-black-soft border border-white/5 border-t-2 border-t-red-brand p-8 relative group hover:border-red-brand/30 transition-all duration-300">
+          <div class="absolute top-6 right-8 text-red-brand/10 text-6xl font-serif leading-none">"</div>
+          <div class="flex gap-1 text-yellow-400 text-sm mb-4">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+              class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="text-silver/70 text-base leading-relaxed mb-6 relative z-10">
+            "Meu filho foi selecionado após 8 meses de treino. O trabalho técnico e físico é impressionante para a idade
+            dele. Recomendo demais para qualquer família que queira investir no sonho do filho."
+          </p>
+          <div class="flex items-center gap-3 pt-4 border-t border-white/5">
+            <div class="w-10 h-10 rounded-full bg-red-brand/20 flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-user text-red-glow text-sm"></i>
+            </div>
+            <div>
+              <p class="font-barlow-cond text-silver-light font-bold uppercase tracking-wider text-sm">Anderson Silva
+              </p>
+              <p class="text-[10px] text-red-glow uppercase tracking-widest">Pai do Atleta · Sub-17</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Avaliação 6 — CTA card -->
+        <div
+          class="bg-gradient-to-br from-red-brand/10 to-red-dark/5 border border-red-brand/30 p-8 flex flex-col items-center justify-center text-center group hover:border-red-brand/60 transition-all duration-300">
+          <div class="flex gap-1 text-yellow-400 text-xl mb-4">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+              class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="font-bebas text-3xl text-silver-light mb-2">Seja o próximo!</p>
+          <p class="text-silver/50 text-sm mb-6 leading-relaxed">Venha fazer sua aula experimental gratuita e deixe a
+            sua avaliação.</p>
+          <a href="https://wa.me/5581999981351?text=Ol%C3%A1,%20tenho%20interesse%20na%20Academia%20Performar!%20Gostaria%20de%20saber%20mais."
+            target="_blank"
+            class="inline-flex items-center gap-2 bg-red-brand text-white px-6 py-3 font-barlow-cond text-sm tracking-widest uppercase font-bold hover:bg-red-glow transition-all shadow-[0_4px_15px_rgba(192,0,26,0.3)]">
+            <i class="fab fa-whatsapp text-lg"></i> Agendar Grátis
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="relative py-32 bg-black-base overflow-hidden" id="cta">
+    <div
+      class="absolute inset-0 font-bebas text-[25vw] text-red-brand/[0.03] flex items-center justify-center whitespace-nowrap pointer-events-none select-none">
+      PERFORMAR</div>
+    <div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
+      <p class="text-[10px] tracking-[5px] uppercase text-red-glow font-bold mb-6">Comece agora</p>
+      <h2 class="font-bebas text-6xl md:text-8xl text-silver-light leading-none mb-8">Seu filho tem o
+        <span class="text-red-glow light-sweep block md:inline"> talento</span><br>Nós
+        temos o <span class="text-red-glow light-sweep block md:inline"> caminho</span>
+      </h2>
+      <p class="text-silver/60 text-xl italic mb-12 max-w-2xl mx-auto leading-relaxed">Não espere a oportunidade passar.
+        Venha fazer parte da família Performar e dê o primeiro passo rumo ao futebol profissional.</p>
+
+      <div class="flex justify-center mt-4">
+        <a href="https://wa.me/5581999981351?text=Ol%C3%A1,%20tenho%20interesse%20na%20Academia%20Performar!%20Gostaria%20de%20saber%20mais."
+          class="inline-flex items-center gap-4 bg-red-brand text-white px-8 md:px-12 py-5 font-barlow-cond text-xl md:text-2xl tracking-widest uppercase font-bold hover:bg-red-glow transition-all duration-300 transform hover:-translate-y-1 hover:scale-105 shadow-[0_10px_30px_rgba(192,0,26,0.4)]"
+          target="_blank">
+          <i class="fab fa-whatsapp text-3xl"></i> Quero ser um atleta de elite
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#050505] border-t border-red-brand/20 py-12 px-6 text-center">
+    <div class="max-w-4xl mx-auto">
+      <div
+        class="flex items-center justify-center gap-8 mb-8 opacity-50 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-500">
+        <img src="logo-perfomar.png" alt="Logo Performar" class="h-12 md:h-16 object-contain">
+        <div class="w-px h-10 bg-red-brand/30"></div>
+        <img src="ÍbisSC.png" alt="Logo Íbis SC" class="h-12 md:h-16 object-contain">
+      </div>
+      <p class="text-xs md:text-sm text-silver/40 tracking-[2px] uppercase">
+        © 2026 <strong class="text-red-brand">Academia Performar</strong> · Parceiro Oficial Íbis Sport Club · Arena
+        Society Candeias — Pernambuco
+      </p>
+      <em class="block mt-4 text-[10px] italic text-silver/20 tracking-wider">"Formando atletas, construindo
+        futuros."</em>
+    </div>
+  </footer>
+
+  <script>
+    // ── Hero Carousel ──────────────────────────────────────────
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.carousel-item');
+
+    function nextSlide() {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + 1) % slides.length;
+      slides[currentSlide].classList.add('active');
+    }
+    setInterval(nextSlide, 5000);
+
+    // ── Mobile Menu ────────────────────────────────────────────
+    const menuBtn = document.querySelector('button.lg\\:hidden');
+    const navLinks = document.querySelector('ul.hidden.lg\\:flex');
+
+    menuBtn?.addEventListener('click', () => {
+      navLinks.classList.toggle('hidden');
+      navLinks.classList.toggle('flex');
+      navLinks.classList.toggle('flex-col');
+      navLinks.classList.toggle('absolute');
+      navLinks.classList.toggle('top-full');
+      navLinks.classList.toggle('left-0');
+      navLinks.classList.toggle('right-0');
+      navLinks.classList.toggle('bg-black-base');
+      navLinks.classList.toggle('p-6');
+      navLinks.classList.toggle('border-b');
+      navLinks.classList.toggle('border-red-brand/30');
+    });
+
+    // ── Athletes Carousel ──────────────────────────────────────
+    (function () {
+      const track = document.getElementById('athletes-track');
+      const cards = track ? track.children : [];
+      const dotsContainer = document.getElementById('athletes-dots');
+      const prevBtn = document.getElementById('athletes-prev');
+      const nextBtn = document.getElementById('athletes-next');
+      let dots = [];
+      let current = 0;
+      let perView = 1;
+
+      function getPerView() {
+        if (window.innerWidth >= 1024) return 3;
+        if (window.innerWidth >= 768) return 2;
+        return 1;
+      }
+
+      function updateCardWidths() {
+        perView = getPerView();
+
+        // Forçar layout flex inquebrável para garantir que nenhum card suma
+        track.style.display = 'flex';
+        track.style.flexWrap = 'nowrap';
+        track.style.width = '100%';
+
+        // Fix card widths
+        Array.from(cards).forEach(c => {
+          c.style.flex = `0 0 ${100 / perView}%`;
+          c.style.maxWidth = `${100 / perView}%`;
+          c.style.display = 'block';
+        });
+
+        // Generate one dot PER ATHLETE
+        dotsContainer.innerHTML = '';
+        dots = [];
+        for (let i = 0; i < cards.length; i++) {
+          const btn = document.createElement('button');
+          btn.className = 'athlete-dot h-1 transition-all duration-300';
+          btn.style.width = '1rem';
+          btn.style.background = 'rgba(200,200,200,0.2)';
+          btn.addEventListener('click', () => goTo(i));
+          dotsContainer.appendChild(btn);
+          dots.push(btn);
+        }
+      }
+
+      function goTo(idx) {
+        if (!cards.length) return;
+
+        current = Math.max(0, Math.min(idx, cards.length - 1));
+
+        // Clamping para desktop não passar do último possível
+        const maxScrollIdx = Math.max(0, cards.length - perView);
+        const transIdx = Math.min(current, maxScrollIdx);
+
+        // Movimentação exata
+        const pct = (100 / perView) * transIdx;
+        track.style.transform = `translateX(-${pct}%)`;
+
+        // Mas a barrinha (dot) acende exatamente no atleta selecionado!
+        dots.forEach((d, i) => {
+          const active = i === current;
+          d.style.width = active ? '2.5rem' : '1rem';
+          d.style.background = active ? '#C0001A' : 'rgba(200,200,200,0.2)';
+        });
+      }
+
+      function init() {
+        if (!track) return;
+        updateCardWidths();
+        goTo(0);
+      }
+
+      prevBtn?.addEventListener('click', () => goTo(current - 1));
+      nextBtn?.addEventListener('click', () => goTo(current + 1));
+
+      window.addEventListener('resize', () => {
+        updateCardWidths();
+        goTo(current);
+      });
+
+      // Auto-advance
+      setInterval(() => {
+        if (!cards.length) return;
+        goTo(current >= cards.length - 1 ? 0 : current + 1);
+      }, 6000);
+
+      init();
+    })();
+
+    // ── FAQ Toggle ─────────────────────────────────────────────
+    function toggleFaq(button) {
+      const answer = button.nextElementSibling;
+      const icon = button.querySelector('i.fa-plus');
+
+      // Fecha outras abertas (opcional, manter o estilo accordion)
+      document.querySelectorAll('.faq-answer').forEach(el => {
+        if (el !== answer) {
+          el.classList.add('hidden');
+          el.previousElementSibling.querySelector('i').style.transform = 'rotate(0deg)';
+        }
+      });
+
+      if (answer.classList.contains('hidden')) {
+        answer.classList.remove('hidden');
+        icon.style.transform = 'rotate(45deg)';
+      } else {
+        answer.classList.add('hidden');
+        icon.style.transform = 'rotate(0deg)';
+      }
+    }
+
+    // ── Scroll Animations (Fade In / Fade Out) ─────────────────
+    document.addEventListener("DOMContentLoaded", () => {
+      const faders = document.querySelectorAll('.fade-in-section');
+      const appearOptions = {
+        threshold: 0.15,
+        rootMargin: "0px 0px -50px 0px"
+      };
+
+      const appearOnScroll = new IntersectionObserver(function (entries, observer) {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+          } else {
+            entry.target.classList.remove('is-visible');
+          }
+        });
+      }, appearOptions);
+
+      faders.forEach(fader => {
+        appearOnScroll.observe(fader);
+      });
+    });
+  </script>
+
+  <!-- WHATSAPP FLOATING BUTTON -->
+  <a href="https://wa.me/5581999981351?text=Ol%C3%A1,%20tenho%20interesse%20na%20Academia%20Performar!%20Gostaria%20de%20saber%20mais."
+    target="_blank" class="whatsapp-float" aria-label="Contato via WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+</body>
+
+
+</html>

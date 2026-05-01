@@ -1,0 +1,272 @@
+/* 
+    PERFORMAR ACADEMY - OFFICIAL STYLES
+    Converted from original Tailwind @apply rules to Vanilla CSS for maximum stability.
+*/
+
+:root {
+    --red-brand: #C0001A;
+    --red-dark: #8B0013;
+    --red-glow: #FF1A35;
+    --black-base: #0A0A0A;
+    --black-medium: #111111;
+    --black-soft: #1A1A1A;
+    --silver: #C8C8C8;
+    --silver-light: #EDEDED;
+}
+
+/* NAVIGATION */
+.glass-nav {
+    background-color: rgba(10, 10, 10, 0.9) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(192, 0, 26, 0.3);
+}
+
+/* BUTTONS */
+.btn-primary {
+    display: inline-block;
+    background-color: var(--red-brand);
+    color: white;
+    padding: 0.875rem 2.25rem;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    border: none;
+    cursor: pointer;
+    clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 100%, 12px 100%);
+}
+
+.btn-primary:hover {
+    background-color: var(--red-glow);
+    transform: translateY(-2px);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+.btn-outline {
+    display: inline-block;
+    background-color: transparent;
+    color: var(--silver-light);
+    padding: 0.875rem 2.25rem;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.btn-outline:hover {
+    border-color: white;
+    color: white;
+}
+
+/* HERO CAROUSEL */
+.carousel-item {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    width: 100%;
+}
+
+.carousel-item.active {
+    opacity: 1;
+}
+
+/* FAQ */
+.faq-answer {
+    display: block;
+}
+/* .hidden deve vir DEPOIS para ganhar na especificidade */
+.faq-answer.hidden {
+    display: none !important;
+}
+
+/* ATHLETES CAROUSEL */
+#athletes-carousel .overflow-hidden {
+    /* O container que corta o conteúdo lateral */
+    overflow: hidden;
+}
+
+#athletes-track {
+    display: flex;
+    /* Transição suave - JS define o transform em px */
+    transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: transform;
+    /* Sem width forçada — JS calcula e define a largura de cada card */
+}
+
+/* O JS define .width, .minWidth e .maxWidth via style inline */
+/* Este seletor garante que os cards nunca encolham */
+#athletes-track > * {
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+/* BACKGROUND & GRAPHIC ELEMENTS */
+.bg-grid-pattern {
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+}
+
+.bg-dot-pattern {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 24px 24px;
+}
+
+.glow-red {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(192, 0, 26, 0.15) 0%, transparent 70%);
+    filter: blur(60px);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.glow-red-small {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(255, 26, 53, 0.1) 0%, transparent 70%);
+    filter: blur(40px);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* ATHLETE TAG STYLING */
+.athlete-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(192, 0, 26, 0.15);
+    border: 1px solid rgba(192, 0, 26, 0.4);
+    backdrop-filter: blur(4px);
+    padding: 0.35rem 0.75rem;
+    color: var(--red-glow);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.65rem;
+    border-radius: 2px;
+    margin-bottom: 1rem;
+}
+
+.athlete-tag span {
+    color: #FFD700; /* Gold star color */
+}
+
+/* CAROUSEL DOTS */
+.athlete-dot {
+    transition: width 0.3s ease, background 0.3s ease;
+    cursor: pointer;
+}
+
+/* UTILS */
+.section-divider {
+    height: 1px;
+    width: 100%;
+    background: linear-gradient(90deg, transparent, rgba(192, 0, 26, 0.3), transparent);
+}
+
+/* PREMIUM LIGHT SWEEP EFFECT */
+.light-sweep {
+    position: relative;
+    display: inline-block;
+    background: linear-gradient(
+        120deg,
+        rgba(255, 255, 255, 0) 40%,
+        rgba(255, 255, 255, 0.8) 50%,
+        rgba(255, 255, 255, 0) 60%
+    );
+    background-size: 200% auto;
+    background-color: var(--red-glow);
+    color: var(--red-glow);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 4s linear infinite;
+}
+
+@keyframes shine {
+    to {
+        background-position: 200% center;
+    }
+}
+
+/* SCROLL FADE IN EFFECTS */
+.fade-in-section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    will-change: opacity, transform;
+}
+
+.fade-in-section.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* WHATSAPP FLOATING BUTTON */
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background-color: #25d366;
+    color: #fff;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 32px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    animation: whatsapp-pulse 2s infinite;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1) rotate(5deg);
+    background-color: #20ba5a;
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5);
+    color: white;
+}
+
+@keyframes whatsapp-pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+
+/* Responsive adjustment for mobile */
+@media (max-width: 768px) {
+    .whatsapp-float {
+        bottom: 20px;
+        right: 20px;
+        width: 54px;
+        height: 54px;
+        font-size: 28px;
+    }
+}
